@@ -251,13 +251,13 @@ Not a list of everything I've touched — what I actually reach for, and when.
 The block below isn't a widget service — it's regenerated every morning by [an Action in this repo](.github/workflows/update-dashboard.yml): the GitHub API, ~150 lines of Node, [and no dependencies](update_dashboard.js).
 
 <!--START_SECTION:dashboard-->
-`46 public repos` · `49 stars` · `shipping since Feb 2026` · `synced 2026-11-27 11:42 UTC`
+`46 public repos` · `49 stars` · `shipping since Feb 2026` · `synced 2026-11-28 11:18 UTC`
 
 **most recently touched**
 
 | repo | lang | what | last push | state |
 |---|---|---|---|---|
-| [`lemon`](https://github.com/ka1rav6/lemon) | Shell | A modern systems programming language that is meant to keep the simple C/C++ syntax  | 4d ago | `warm` |
+| [`lemon`](https://github.com/ka1rav6/lemon) | Shell | A modern systems programming language that is meant to keep the simple C/C++ syntax  | 5d ago | `warm` |
 | [`mlux`](https://github.com/ka1rav6/mlux) | C++ | A fully customizable terminal multiplexer with the ability to save sessions and rest | 1mo ago | `resting` |
 | [`endemica`](https://github.com/ka1rav6/endemica) | Python | Our submission for the hackIIITD hackathon - Team Prometheus | 1mo ago | `resting` |
 | [`frew`](https://github.com/ka1rav6/frew) | C++ | This is here to teach you about creating an ML engine from scratch (for educational  | 1mo ago | `resting` |
