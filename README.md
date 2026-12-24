@@ -251,18 +251,18 @@ Not a list of everything I've touched — what I actually reach for, and when.
 The block below isn't a widget service — it's regenerated every morning by [an Action in this repo](.github/workflows/update-dashboard.yml): the GitHub API, ~150 lines of Node, [and no dependencies](update_dashboard.js).
 
 <!--START_SECTION:dashboard-->
-`47 public repos` · `49 stars` · `shipping since Feb 2026` · `synced 2026-12-23 09:30 UTC`
+`47 public repos` · `49 stars` · `shipping since Feb 2026` · `synced 2026-12-24 09:47 UTC`
 
 **most recently touched**
 
 | repo | lang | what | last push | state |
 |---|---|---|---|---|
-| [`thor-odinlings`](https://github.com/ka1rav6/thor-odinlings) | — | Learn odin through navigating instructional and sequential broken code | 18d ago | `warm` |
-| [`lemon`](https://github.com/ka1rav6/lemon) | Shell | A modern systems programming language that is meant to keep the simple C/C++ syntax  | 29d ago | `resting` |
+| [`ka1rav6.github.io`](https://github.com/ka1rav6/ka1rav6.github.io) | TypeScript | Making a website that contains my portfolio | today | `building` |
+| [`thor-odinlings`](https://github.com/ka1rav6/thor-odinlings) | — | Learn odin through navigating instructional and sequential broken code | 19d ago | `warm` |
+| [`lemon`](https://github.com/ka1rav6/lemon) | Shell | A modern systems programming language that is meant to keep the simple C/C++ syntax  | 1mo ago | `resting` |
 | [`mlux`](https://github.com/ka1rav6/mlux) | C++ | A fully customizable terminal multiplexer with the ability to save sessions and rest | 1mo ago | `resting` |
-| [`endemica`](https://github.com/ka1rav6/endemica) | Python | Our submission for the hackIIITD hackathon - Team Prometheus | 1mo ago | `resting` |
+| [`endemica`](https://github.com/ka1rav6/endemica) | Python | Our submission for the hackIIITD hackathon - Team Prometheus | 2mo ago | `resting` |
 | [`frew`](https://github.com/ka1rav6/frew) | C++ | This is here to teach you about creating an ML engine from scratch (for educational  | 2mo ago | `resting` |
-| [`friday`](https://github.com/ka1rav6/friday) | Rust | Submission for the nvidia nebius hackathon | 2mo ago | `resting` |
 
 **where the time goes** <sub>(primary language, public repos)</sub>
 
