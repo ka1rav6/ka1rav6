@@ -251,14 +251,14 @@ Not a list of everything I've touched — what I actually reach for, and when.
 The block below isn't a widget service — it's regenerated every morning by [an Action in this repo](.github/workflows/update-dashboard.yml): the GitHub API, ~150 lines of Node, [and no dependencies](update_dashboard.js).
 
 <!--START_SECTION:dashboard-->
-`47 public repos` · `49 stars` · `shipping since Feb 2026` · `synced 2026-12-24 09:47 UTC`
+`47 public repos` · `49 stars` · `shipping since Feb 2026` · `synced 2026-12-25 09:50 UTC`
 
 **most recently touched**
 
 | repo | lang | what | last push | state |
 |---|---|---|---|---|
-| [`ka1rav6.github.io`](https://github.com/ka1rav6/ka1rav6.github.io) | TypeScript | Making a website that contains my portfolio | today | `building` |
-| [`thor-odinlings`](https://github.com/ka1rav6/thor-odinlings) | — | Learn odin through navigating instructional and sequential broken code | 19d ago | `warm` |
+| [`ka1rav6.github.io`](https://github.com/ka1rav6/ka1rav6.github.io) | TypeScript | Making a website that contains my portfolio | yesterday | `building` |
+| [`thor-odinlings`](https://github.com/ka1rav6/thor-odinlings) | — | Learn odin through navigating instructional and sequential broken code | 20d ago | `warm` |
 | [`lemon`](https://github.com/ka1rav6/lemon) | Shell | A modern systems programming language that is meant to keep the simple C/C++ syntax  | 1mo ago | `resting` |
 | [`mlux`](https://github.com/ka1rav6/mlux) | C++ | A fully customizable terminal multiplexer with the ability to save sessions and rest | 1mo ago | `resting` |
 | [`endemica`](https://github.com/ka1rav6/endemica) | Python | Our submission for the hackIIITD hackathon - Team Prometheus | 2mo ago | `resting` |
